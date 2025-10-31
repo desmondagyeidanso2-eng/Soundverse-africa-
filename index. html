@@ -1,0 +1,298 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SoundVerse Africa — Music Promotions</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0b0b; --card:#0f0f0f; --muted:#bdb6a7; --gold:#d4af37; --accent:#c9a93a;
+      --glass: rgba(255,255,255,0.03);
+      font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#050505);color:#fff}
+    a{color:var(--gold);text-decoration:none}
+    header{position:sticky;top:0;z-index:40;background:linear-gradient(180deg,rgba(0,0,0,0.35),transparent);backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,0.03)}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--gold),#b8871f);display:flex;align-items:center;justify-content:center;color:#0b0b0b;font-weight:700}
+    .navlinks{display:flex;gap:14px;align-items:center}
+    .btn{padding:10px 14px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.06);cursor:pointer}/* HERO */
+.hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;padding:48px 0}
+.hero-card{background:var(--card);padding:28px;border-radius:14px;box-shadow:0 6px 30px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.03)}
+h1{font-size:28px;margin:0 0 8px;color:var(--gold)}
+p.lead{color:var(--muted);margin:0 0 16px}
+
+/* releases grid */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.release{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:14px;border-radius:12px;display:flex;gap:12px;align-items:center}
+.art{width:84px;height:84px;border-radius:8px;background:linear-gradient(135deg,var(--gold),#ad8b2c);display:flex;align-items:center;justify-content:center;font-weight:700;color:#0b0b0b}
+.meta{flex:1}
+.meta h3{margin:0;font-size:16px}
+.meta small{color:var(--muted)}
+audio{width:100%;margin-top:8px}
+
+/* artists */
+.artists{display:flex;flex-wrap:wrap;gap:12px}
+.artist{background:var(--glass);padding:12px;border-radius:10px;min-width:150px;flex:1 1 140px;text-align:center}
+
+/* form */
+.card{background:var(--card);padding:18px;border-radius:12px}
+label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+input[type=text],input[type=email],textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff}
+input[type=file]{color:var(--muted)}
+.footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
+
+/* responsive */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;}
+  .grid{grid-template-columns:1fr}
+  .navlinks{display:none}
+  .mobile-show{display:flex}
+}
+.mobile-show{display:none}
+
+/* small helpers */
+.muted{color:var(--muted)}
+.pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.02);font-size:13px}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">SV</div>
+        <div>
+          <div style="font-weight:700;color:var(--gold)">SoundVerse Africa</div>
+          <div style="font-size:12px;color:var(--muted)">Promote • Share • Connect</div>
+        </div>
+      </div>
+      <nav class="navlinks">
+        <a href="#home">Home</a>
+        <a href="#releases">Releases</a>
+        <a href="#artists">Artists</a>
+        <a href="#submit">Submit</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="mobile-show">
+        <button class="btn" onclick="openNav()">Menu</button>
+      </div>
+    </div>
+  </header>  <main class="container" id="app">
+    <!-- HOME -->
+    <section id="home" class="page">
+      <div class="hero">
+        <div class="hero-card">
+          <h1>SoundVerse Africa</h1>
+          <p class="lead">Black & gold promotions for all genres — share your tracks, reach fans, and grow your audience across Africa and beyond.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <a class="pill" href="#releases">Latest Releases</a>
+            <a class="pill" href="#submit">Submit Your Track</a>
+            <a class="pill" href="#artists">Featured Artists</a>
+          </div><div style="margin-top:18px">
+        <div class="card">
+          <strong>Featured release</strong>
+          <div style="display:flex;gap:12px;margin-top:12px;align-items:center">
+            <div class="art">A1</div>
+            <div style="flex:1">
+              <div style="font-weight:600">Sample Beat — Artist A</div>
+              <div class="muted">Released: Oct 2025 • Genre: All</div>
+              <audio controls preload="none">
+                <source src="tracks/sample-track-1.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+              </audio>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside style="position:relative">
+      <div class="card" style="text-align:center">
+        <h3 style="color:var(--gold);margin:0">Get Promoted</h3>
+        <p class="muted" style="font-size:14px">Submit your track and we'll feature it on the homepage, socials, and playlist.</p>
+        <div style="margin-top:12px">
+          <a class="btn" href="#submit">Submit Track</a>
+        </div>
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+        <div style="text-align:left">
+          <strong>Why SoundVerse</strong>
+          <ul style="padding-left:18px;margin-top:8px;color:var(--muted)">
+            <li>Curated promo for new & independent artists</li>
+            <li>Social push & playlist placements</li>
+            <li>Simple submission process</li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- quick releases preview -->
+  <h2 style="margin-top:28px">Latest Releases</h2>
+  <div class="grid" id="releases-grid">
+    <!-- JavaScript will fill this with releases -->
+  </div>
+</section>
+
+<!-- RELEASES PAGE -->
+<section id="releases" class="page" style="display:none">
+  <h2>All Releases</h2>
+  <div class="grid" id="all-releases">
+  </div>
+</section>
+
+<!-- ARTISTS PAGE -->
+<section id="artists" class="page" style="display:none">
+  <h2>Featured Artists</h2>
+  <div class="artists" id="artists-list">
+  </div>
+</section>
+
+<!-- SUBMIT PAGE -->
+<section id="submit" class="page" style="display:none">
+  <h2>Submit Your Track</h2>
+  <div class="card">
+    <form id="submit-form" onsubmit="return handleSubmit(event)">
+      <label for="artist">Artist / Producer</label>
+      <input type="text" id="artist" name="artist" placeholder="Artist or producer name" required>
+
+      <label for="title" style="margin-top:10px">Track Title</label>
+      <input type="text" id="title" name="title" placeholder="Song or beat title" required>
+
+      <label for="genre" style="margin-top:10px">Genre</label>
+      <select id="genre" name="genre">
+        <option>Afrobeats</option>
+        <option>Hip-hop</option>
+        <option>Gospel</option>
+        <option>Dancehall</option>
+        <option>EDM</option>
+        <option>All</option>
+        <option>Other</option>
+      </select>
+
+      <label for="file" style="margin-top:10px">Audio File (mp3, wav)</label>
+      <input type="file" id="file" name="file" accept="audio/*" required>
+
+      <label for="notes" style="margin-top:10px">Notes / Links</label>
+      <textarea id="notes" name="notes" rows="3" placeholder="Beat lease link, socials, delivery notes"></textarea>
+
+      <div style="margin-top:12px;display:flex;gap:10px">
+        <button class="btn" type="submit">Send for Review</button>
+        <button class="btn" type="button" onclick="resetForm()">Reset</button>
+      </div>
+      <p class="muted" style="margin-top:10px;font-size:13px">Note: This demo form does not upload to a server. To accept submissions live you must connect this form to a backend (see README comments inside the HTML).</p>
+    </form>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="page" style="display:none">
+  <h2>About SoundVerse Africa</h2>
+  <div class="card">
+    <p class="muted">SoundVerse Africa is a promotion hub focused on independent artists and producers across the continent. We showcase new releases, create playlists, and help artists reach new listeners.</p>
+    <p class="muted">Built with a black & gold aesthetic to emphasize premium, modern promotions for every genre.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="page" style="display:none">
+  <h2>Contact</h2>
+  <div class="card" style="display:grid;grid-template-columns:1fr 320px;gap:18px;align-items:start">
+    <div>
+      <form onsubmit="contactSubmit(event)">
+        <label for="name">Your name</label>
+        <input type="text" id="name" required>
+        <label for="email" style="margin-top:10px">Email</label>
+        <input type="email" id="email" required>
+        <label for="message" style="margin-top:10px">Message</label>
+        <textarea id="message" rows="4"></textarea>
+        <div style="margin-top:10px">
+          <button class="btn" type="submit">Send</button>
+        </div>
+      </form>
+    </div>
+    <aside style="background:var(--glass);padding:12px;border-radius:8px">
+      <strong style="color:var(--gold)">Contact Info</strong>
+      <p class="muted" style="margin:8px 0">Email: hello@soundverse.africa (replace with your working email)</p>
+      <p class="muted" style="margin:8px 0">Socials: @soundverseafrica (update links)</p>
+    </aside>
+  </div>
+</section>
+
+<div class="footer">© SoundVerse Africa • Made with passion • Replace sample files & email before publishing</div>
+
+  </main>  <script>
+    // Simple client-side router (hash-based)
+    const pages = Array.from(document.querySelectorAll('.page'));
+    function show(hash){
+      const id = (hash||location.hash||'#home').replace('#','');
+      pages.forEach(p=>p.style.display = (p.id===id)?'block':'none');
+      // scroll to top
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+    window.addEventListener('hashchange',()=> show(location.hash));
+    show(location.hash || '#home');
+
+    // Sample data (replace with real releases dynamically)
+    const sampleReleases = [
+      {artist:'Artist A',title:'Sunrise Beat',file:'tracks/sample-track-1.mp3',genre:'All',date:'2025-10-01'},
+      {artist:'DJ B',title:'Night Drive',file:'tracks/sample-track-2.mp3',genre:'Hip-hop',date:'2025-09-23'},
+      {artist:'Singer C',title:'Golden Hour',file:'tracks/sample-track-3.mp3',genre:'Afrobeats',date:'2025-08-12'},
+      {artist:'Producer D',title:'Rhythm Flow',file:'tracks/sample-track-4.mp3',genre:'EDM',date:'2025-07-05'}
+    ];
+
+    function renderReleases(){
+      const grid = document.getElementById('releases-grid');
+      const all = document.getElementById('all-releases');
+      const artistsEl = document.getElementById('artists-list');
+      grid.innerHTML = '';
+      all.innerHTML = '';
+      artistsEl.innerHTML = '';
+      sampleReleases.forEach((r,i)=>{
+        const item = document.createElement('div'); item.className='release';
+        item.innerHTML = `<div class="art">${String.fromCharCode(65+i)}</div><div class="meta"><h3>${r.title}</h3><small class="muted">${r.artist} • ${r.date} • ${r.genre}</small><audio controls preload="none"><source src="${r.file}" type="audio/mpeg">Your browser does not support audio.</audio></div>`;
+        grid.appendChild(item);
+        const item2 = item.cloneNode(true); all.appendChild(item2);
+
+        // artist card
+        const card = document.createElement('div'); card.className='artist';
+        card.innerHTML = `<div style="font-weight:600">${r.artist}</div><div class="muted" style="font-size:13px">${r.genre}</div>`;
+        artistsEl.appendChild(card);
+      });
+    }
+    renderReleases();
+
+    // Form handlers (demo)
+    function handleSubmit(e){
+      e.preventDefault();
+      const f = e.target;
+      // this demo doesn't upload; just show success and reset
+      alert('Thanks! Your submission was received (demo). Replace form action to upload to your server or third-party service.');
+      f.reset();
+      location.hash = '#home';
+      return false;
+    }
+    function resetForm(){document.getElementById('submit-form').reset();}
+    function contactSubmit(e){e.preventDefault();alert('Message sent (demo). Update email sending in backend before going live.');e.target.reset();}
+
+    // mobile menu (simple)
+    function openNav(){
+      const nav = document.querySelector('.navlinks');
+      if(nav.style.display==='flex') nav.style.display='none'; else nav.style.display='flex';
+    }
+  </script>  <!--
+    README / Next steps for you:
+    1. Replace sample audio files in 'tracks/' with your real mp3 files.
+    2. Connect the submit form to a server endpoint or use services like Formspree, Netlify Forms, or a simple backend to receive uploads.
+    3. Update contact email and social links in the contact section.
+    4. To host: upload this single file (index.html) to any static host (Netlify, Vercel, GitHub Pages) along with a 'tracks' folder for audio.
+    5. If you want a real multi-file site, split sections into separate HTML pages and update nav links.
+  --></body>
+</html>
